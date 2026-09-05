@@ -4,6 +4,7 @@ import { HomePageComponent } from './components/home/home.component';
 import { SelectComponent } from './components/select/select.component';
 import { LeaderboardComponent } from './components/leaderboard/leaderboard.component';
 import { ProfileComponent } from './components/profile/profile.component';
+import { AdddataComponent } from './components/adddata/adddata/adddata.component';
 
 
 
@@ -16,6 +17,7 @@ export const routes: Routes = [
   
   {path : 'leaderboard', component : LeaderboardComponent},
   {path : 'profile', component : ProfileComponent},
+  {path : 'add', component : AdddataComponent},
 
 
 

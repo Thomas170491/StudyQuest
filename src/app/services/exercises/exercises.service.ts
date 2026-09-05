@@ -58,17 +58,13 @@ export class ExerciseService {
         if (filteredExercises.length === 0) {
     
           let level2 = level + 1;
-          
+
           return exercises.filter(exercise => exercise.level === level2);
 
           
         }
 
-        if(filteredExercises.length %4 === 0){
-          this.lifetokenserviceService.incrementLifetokens();
-          alert('Bravo! Tu as terminé tous les exercices de ce niveau!')
-        }
-
+    
 
         return filteredExercises;
       }),
