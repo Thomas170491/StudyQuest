@@ -150,7 +150,7 @@ export class ExerciseService {
   async deleteExercise(id: string): Promise<void> {
     try {
       await this.firestoreService.deleteData('Exercises', id);
-      const exercises = this.exerciseSubject.value.filter(exercise => exercise.id === id);
+      const exercises = this.exerciseSubject.value.filter(exercise => exercise.id !== id);
       this.exerciseSubject.next(exercises);
     } catch (error) {
       console.error('Error deleting exercise:', error);

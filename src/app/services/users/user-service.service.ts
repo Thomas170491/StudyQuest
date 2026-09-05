@@ -41,23 +41,27 @@ export class UserService {
 
   // Add a new user
   async addUser(user: User): Promise<void> {
-    try{
-      const currentUser = this._auth.currentUser
-    
-      if (currentUser) {
-        const fbDoc = doc(this._firestore,`Users/${currentUser.uid}`)
-        await setDoc(fbDoc, {...user}).catch(err => console.error('Error adding User to database:', err));
-        const users = this.usersSubject.value;
-        users.push(user);
-        this.usersSubject.next(users);
-      } else {
+    try {
+      const currentUser = this._auth.currentUser;
+
+      if (!currentUser) {
         throw new Error('No authenticated user found');
       }
-      const users = this.usersSubject.value;
-      users.push(user);
-      this.usersSubject.next(users);
-    }catch(error){
-      console.error('Error adding user:', error)
+
+      const fbDoc = doc(
+        this._firestore,
+        `Users/${currentUser.uid}`
+      );
+
+      await setDoc(fbDoc, { ...user });
+
+      this.usersSubject.next([
+        ...this.usersSubject.value,
+        user
+      ]);
+
+    } catch (error) {
+      console.error('Error adding user:', error);
     }
   }
 

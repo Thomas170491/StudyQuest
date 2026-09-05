@@ -1,7 +1,15 @@
 import { Injectable } from '@angular/core';
-import { Firestore, collection, collectionData,addDoc,setDoc,doc,updateDoc } from '@angular/fire/firestore';
-import { deleteDoc } from 'firebase/firestore';
+
 import { Observable } from 'rxjs';
+import {
+  Firestore,
+  collection,
+  collectionData,
+  addDoc,
+  doc,
+  updateDoc,
+  deleteDoc
+} from '@angular/fire/firestore';
 
 @Injectable({
   providedIn: 'root'
@@ -24,9 +32,8 @@ export class FirestoreService {
     await  updateDoc(doc(collectionRef, id), data);
   }
 
-  async deleteData(collectionName: string, id: string): Promise<void> {
-    const collectionRef = collection(this.firestore, collectionName);
-    const fbDoc = doc(this.firestore,collectionRef + id);
-    await deleteDoc(fbDoc);
-  }
+async deleteData(collectionName: string, id: string): Promise<void> {
+  const fbDoc = doc(this.firestore, collectionName, id);
+  await deleteDoc(fbDoc);
+}
 }
