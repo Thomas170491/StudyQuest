@@ -1,7 +1,6 @@
 {
   "name": "study-quest",
   "version": "0.0.0",
-
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -22,8 +21,9 @@
     "@angular/platform-browser": "^18.2.0",
     "@angular/platform-browser-dynamic": "^18.2.0",
     "@angular/router": "^18.2.0",
+    "@angular/service-worker": "^18.2.2",
     "@capacitor/angular": "^2.0.3",
-    "@capacitor/cli": "^6.1.2",
+    "@capacitor/camera": "^6.0.2",
     "@capacitor/core": "^6.1.2",
     "@ionic/angular": "^8.3.0",
     "@ionic/core": "^8.3.0",
@@ -40,8 +40,8 @@
     "@angular-devkit/build-angular": "^18.2.0",
     "@angular/cli": "^18.2.0",
     "@angular/compiler-cli": "^18.2.0",
-    "@capacitor/cli": "latest",
-    "@ionic/angular-toolkit": "latest",
+    "@capacitor/cli": "6.1.2",
+    "@ionic/angular-toolkit": "12.1.1",
     "@types/jasmine": "~5.1.0",
     "jasmine-core": "~5.2.0",
     "karma": "~6.4.0",
