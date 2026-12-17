@@ -1,8 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { UserService } from '../../services/users/user-service.service';
 import { Observable } from 'rxjs';
 import { User } from '../../interfaces';
-import { AsyncPipe, NgIf } from '@angular/common';
+import { AsyncPipe } from '@angular/common';
 import { RewardsComponent } from '../rewards/rewards.component';
 import { Router, RouterModule } from '@angular/router';
 import {  IonContent, IonHeader, IonList, IonToolbar,IonMenu, IonTitle, IonItem, IonCard, IonCardContent, IonCardHeader, IonCardTitle, IonSpinner, IonAvatar, IonButton, IonMenuButton, IonButtons } from '@ionic/angular/standalone';
@@ -29,11 +29,11 @@ const UIElements = [
   IonButtons
 ]
 @Component({
-  selector: 'app-profile',
-  standalone: true,
-  imports: [AsyncPipe,RewardsComponent,RouterModule,NgIf,...UIElements],
-  templateUrl: './profile.component.html',
-  styleUrl: './profile.component.scss'
+    selector: 'app-profile',
+    imports: [AsyncPipe, RewardsComponent, RouterModule, ...UIElements],
+    templateUrl: './profile.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './profile.component.scss'
 })
 export class ProfileComponent {
   user$: Observable<User | undefined>;

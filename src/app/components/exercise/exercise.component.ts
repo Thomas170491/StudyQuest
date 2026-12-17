@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, Input, OnInit } from '@angular/core';
+import { ChangeDetectorRef, Component, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ExerciseService } from '../../services/exercises/exercises.service';
 import { firstValueFrom, map, Observable, of, switchMap, tap } from 'rxjs';
 import { Exercise } from '../../interfaces';
@@ -27,11 +27,11 @@ const UIElements = [
 ]
 
 @Component({
-  selector: 'app-exercise',
-  standalone: true,
-  imports: [ProfessorComponent,FilterbySubjectIdPipe, CommonModule, ReactiveFormsModule, FormsModule, ...UIElements, ProgressComponent, ProfessorComponent],
-  templateUrl: './exercise.component.html',
-  styleUrls: ['./exercise.component.scss']
+    selector: 'app-exercise',
+    imports: [ProfessorComponent, FilterbySubjectIdPipe, CommonModule, ReactiveFormsModule, FormsModule, ...UIElements, ProgressComponent, ProfessorComponent],
+    templateUrl: './exercise.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrls: ['./exercise.component.scss']
 })
 
 export class ExerciseComponent implements OnInit {

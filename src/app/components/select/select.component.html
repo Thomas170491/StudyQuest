@@ -2,7 +2,7 @@
   <ion-toolbar>
     <ion-title>Please select a chapter</ion-title>
   </ion-toolbar>
-  
+
 </ion-header>
 
 <ion-content class="ion-padding">
@@ -20,9 +20,11 @@
       </ion-toolbar>
     </ion-header>
     <ion-content class="ion-padding">
-      <app-subject-list *ngIf="selectedChapterId" (SubjectSelected)="presentSubjectModal($event)"
-        [chapterId]="selectedChapterId">
-      </app-subject-list>
+      @if (selectedChapterId) {
+        <app-subject-list (SubjectSelected)="presentSubjectModal($event)"
+          [chapterId]="selectedChapterId">
+        </app-subject-list>
+      }
     </ion-content>
   </ng-template>
   <ng-container *ngTemplateOutlet="chapterDetails"></ng-container>
@@ -39,7 +41,9 @@
       </ion-toolbar>
     </ion-header>
     <ion-content class="ion-padding">
-      <app-exercise *ngIf="selectedSubjectId" [subjectId]="selectedSubjectId"></app-exercise>
+      @if (selectedSubjectId) {
+        <app-exercise [subjectId]="selectedSubjectId"></app-exercise>
+      }
     </ion-content>
   </ng-template>
   <ng-container *ngTemplateOutlet="subjectDetails"></ng-container>

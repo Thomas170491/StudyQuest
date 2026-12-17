@@ -1,8 +1,8 @@
-import { Component, ViewChild } from '@angular/core';
+import { Component, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { ChapterListComponent } from '../chapter-list/chapter-list.component';
 import { SubjectListComponent } from '../subject-list/subject-list.component';
 import { ExerciseComponent } from '../exercise/exercise.component';
-import { AsyncPipe, NgIf, NgTemplateOutlet } from '@angular/common';
+import { AsyncPipe, NgTemplateOutlet } from '@angular/common';
 import {  IonButton, IonButtons, IonContent, IonHeader, IonModal, IonTitle, IonToolbar } from '@ionic/angular/standalone';
 import { LifetokensComponent } from "../lifetokens/lifetokens.component";
 import { Observable } from 'rxjs';
@@ -20,12 +20,11 @@ const UIElements = [
   IonButton,
 ];
 @Component({
-  selector: 'app-select',
-  standalone: true,
-  imports: [ChapterListComponent, SubjectListComponent, ExerciseComponent, LifetokensComponent, NgIf, AsyncPipe, NgTemplateOutlet, ...UIElements],
-  templateUrl: './select.component.html',
-  styleUrl: './select.component.scss',
-
+    selector: 'app-select',
+    imports: [ChapterListComponent, SubjectListComponent, ExerciseComponent, LifetokensComponent, AsyncPipe, NgTemplateOutlet, ...UIElements],
+    templateUrl: './select.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './select.component.scss'
 })
 
 export class SelectComponent {

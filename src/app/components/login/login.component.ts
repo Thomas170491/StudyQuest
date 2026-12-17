@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { AuthService } from '../../services/auth/auth.service';
 import { IonAvatar, IonButton, IonCard, IonCardContent, IonCardHeader, IonCardTitle, IonCol, IonContent, IonHeader, IonItem, IonList, IonRow, IonTitle, IonToolbar } from '@ionic/angular/standalone';
 
@@ -19,11 +19,11 @@ const UIElements = [
   
 ]
 @Component({
-  selector: 'app-login',
-  standalone: true,
-  imports: [...UIElements],
-  templateUrl: './login.component.html',
-  styleUrl: './login.component.scss'
+    selector: 'app-login',
+    imports: [...UIElements],
+    templateUrl: './login.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './login.component.scss'
 })
 
 export class LoginComponent {

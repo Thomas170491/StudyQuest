@@ -1,0 +1,57 @@
+rules_version = '2';
+
+// Proposed Firestore rules for StudyQuest.
+// NOT wired into firebase.json on purpose: compare with the rules currently
+// live in the Firebase console, then deploy explicitly with
+//   firebase deploy --only firestore:rules
+//
+// Content collections (Subjects, Chapters, Exercises) can only be written by
+// accounts with the custom claim `admin: true`, set with the Admin SDK, e.g.
+//   admin.auth().setCustomUserClaims(uid, { admin: true })
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn() && request.auth.token.admin == true;
+    }
+
+    // One document per student, keyed by their Firebase Auth uid.
+    // Signed-in users can read all profiles because the leaderboard needs them.
+    match /Users/{uid} {
+      allow read: if signedIn();
+      allow create, update: if signedIn() && request.auth.uid == uid
+                            && request.resource.data.id == uid;
+      allow delete: if isAdmin();
+    }
+
+    match /Subjects/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /Chapters/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // Lower-case collection written by ChaptersService.updateUserProgress.
+    match /chapters/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /Exercises/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // Everything else is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,5 +1,5 @@
-import { Component, OnInit } from '@angular/core';
-import { AsyncPipe, NgFor } from '@angular/common';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
+import { AsyncPipe } from '@angular/common';
 import { LeaderboardService } from '../../services/leaderboard/leaderboard.service';
 import { Observable } from 'rxjs';
 import { LeaderboardEntry } from '../../interfaces';
@@ -24,11 +24,11 @@ const UIElements = [
 
   ]
 @Component({
-  selector: 'app-leaderboard',
-  standalone: true,
-  imports: [AsyncPipe, NgFor, ...UIElements],
-  templateUrl: './leaderboard.component.html',
-  styleUrls: ['./leaderboard.component.scss']
+    selector: 'app-leaderboard',
+    imports: [AsyncPipe, ...UIElements],
+    templateUrl: './leaderboard.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrls: ['./leaderboard.component.scss']
 })
 export class LeaderboardComponent implements OnInit {
   leaderboard$!: Observable<LeaderboardEntry[]>;

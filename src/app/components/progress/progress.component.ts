@@ -1,10 +1,10 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, OnInit, Input, ChangeDetectionStrategy } from '@angular/core';
 import { Observable } from 'rxjs';
 import { map, tap } from 'rxjs/operators';
 import { Chapter, User } from '../../interfaces';
 import { ChapterService } from '../../services/chapters/chapters.service';
 import { UserService } from '../../services/users/user-service.service';
-import { AsyncPipe, NgIf } from '@angular/common';
+import { AsyncPipe } from '@angular/common';
 import { IonCard, IonCardContent, IonCardHeader, IonCardTitle, IonProgressBar } from '@ionic/angular/standalone';
 
 
@@ -19,11 +19,11 @@ const UIElements=[
 ]
 
 @Component({
-  selector: 'app-progress',
-  templateUrl: './progress.component.html',
-  styleUrls: ['./progress.component.scss'],
-  standalone: true,
-  imports: [AsyncPipe, NgIf,...UIElements]
+    selector: 'app-progress',
+    templateUrl: './progress.component.html',
+    styleUrls: ['./progress.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    imports: [AsyncPipe, ...UIElements]
 })
 export class ProgressComponent implements OnInit { 
   @Input() userId!: string; 
