@@ -20,12 +20,10 @@ const UIElements = [
   IonButton,
 ];
 @Component({
-  selector: 'app-select',
-  standalone: true,
-  imports: [ChapterListComponent, SubjectListComponent, ExerciseComponent, LifetokensComponent, NgIf, AsyncPipe, NgTemplateOutlet, ...UIElements],
-  templateUrl: './select.component.html',
-  styleUrl: './select.component.scss',
-
+    selector: 'app-select',
+    imports: [ChapterListComponent, SubjectListComponent, ExerciseComponent, LifetokensComponent, NgIf, AsyncPipe, NgTemplateOutlet, ...UIElements],
+    templateUrl: './select.component.html',
+    styleUrl: './select.component.scss'
 })
 
 export class SelectComponent {

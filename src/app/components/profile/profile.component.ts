@@ -29,11 +29,10 @@ const UIElements = [
   IonButtons
 ]
 @Component({
-  selector: 'app-profile',
-  standalone: true,
-  imports: [AsyncPipe,RewardsComponent,RouterModule,NgIf,...UIElements],
-  templateUrl: './profile.component.html',
-  styleUrl: './profile.component.scss'
+    selector: 'app-profile',
+    imports: [AsyncPipe, RewardsComponent, RouterModule, NgIf, ...UIElements],
+    templateUrl: './profile.component.html',
+    styleUrl: './profile.component.scss'
 })
 export class ProfileComponent {
   user$: Observable<User | undefined>;

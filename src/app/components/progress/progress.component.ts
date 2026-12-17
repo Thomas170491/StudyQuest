@@ -19,11 +19,10 @@ const UIElements=[
 ]
 
 @Component({
-  selector: 'app-progress',
-  templateUrl: './progress.component.html',
-  styleUrls: ['./progress.component.scss'],
-  standalone: true,
-  imports: [AsyncPipe, NgIf,...UIElements]
+    selector: 'app-progress',
+    templateUrl: './progress.component.html',
+    styleUrls: ['./progress.component.scss'],
+    imports: [AsyncPipe, NgIf, ...UIElements]
 })
 export class ProgressComponent implements OnInit { 
   @Input() userId!: string; 

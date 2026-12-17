@@ -24,11 +24,10 @@ const UIElements = [
   IonIcon,
 ]
 @Component({
-  selector: 'app-subject-list',
-  standalone: true,
-  imports: [NgIf, NgFor, AsyncPipe,JsonPipe, ChapterListComponent,FilterSubjectsByChapterPipe, ...UIElements],
-  templateUrl: './subject-list.component.html',
-  styleUrls: ['./subject-list.component.scss'] // Fixed typo from `styleUrl` to `styleUrls`
+    selector: 'app-subject-list',
+    imports: [NgIf, NgFor, AsyncPipe, JsonPipe, ChapterListComponent, FilterSubjectsByChapterPipe, ...UIElements],
+    templateUrl: './subject-list.component.html',
+    styleUrls: ['./subject-list.component.scss'] // Fixed typo from `styleUrl` to `styleUrls`
 })
 export class SubjectListComponent {
   subjects$: Observable<Subject[]>;

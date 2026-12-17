@@ -16,11 +16,10 @@ const UIElements = [
   IonContent,
 ]
 @Component({
-  selector: 'app-lifetokens',
-  standalone: true,
-  imports: [AsyncPipe, ...UIElements],
-  templateUrl: './lifetokens.component.html',
-  styleUrl: './lifetokens.component.scss'
+    selector: 'app-lifetokens',
+    imports: [AsyncPipe, ...UIElements],
+    templateUrl: './lifetokens.component.html',
+    styleUrl: './lifetokens.component.scss'
 })
 export class LifetokensComponent {
   lifetokens$!:Observable<number>;

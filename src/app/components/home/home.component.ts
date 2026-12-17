@@ -8,11 +8,10 @@ const UIElements = [
 ]
 
 @Component({
-  selector: 'app-home',
-  standalone: true,
-  imports: [...UIElements],
-  templateUrl: './home.component.html',
-  styleUrl: './home.component.scss'
+    selector: 'app-home',
+    imports: [...UIElements],
+    templateUrl: './home.component.html',
+    styleUrl: './home.component.scss'
 })
 export class HomePageComponent {
   title = 'StudyQuest';

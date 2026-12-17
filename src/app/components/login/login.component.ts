@@ -19,11 +19,10 @@ const UIElements = [
   
 ]
 @Component({
-  selector: 'app-login',
-  standalone: true,
-  imports: [...UIElements],
-  templateUrl: './login.component.html',
-  styleUrl: './login.component.scss'
+    selector: 'app-login',
+    imports: [...UIElements],
+    templateUrl: './login.component.html',
+    styleUrl: './login.component.scss'
 })
 
 export class LoginComponent {

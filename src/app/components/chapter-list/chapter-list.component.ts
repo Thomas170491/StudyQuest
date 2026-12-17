@@ -28,13 +28,10 @@ const UIElements = [
 
 ]
 @Component({
-  selector: 'app-chapter-list',
-  standalone: true,
-  imports: [NgFor, NgIf, AsyncPipe,...UIElements],
-  templateUrl: './chapter-list.component.html',
-  styleUrls: ['./chapter-list.component.scss',] 
-
-
+    selector: 'app-chapter-list',
+    imports: [NgFor, NgIf, AsyncPipe, ...UIElements],
+    templateUrl: './chapter-list.component.html',
+    styleUrls: ['./chapter-list.component.scss',]
 })
 export class ChapterListComponent {
   chapters$: Observable<Chapter[]>;

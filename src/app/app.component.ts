@@ -4,12 +4,11 @@ import { UpdatesNotificationComponent } from './components/update-notification/u
 
 
 @Component({
-  selector: 'app-root',
-  standalone: true,
-  imports: [IonRouterOutlet, UpdatesNotificationComponent],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.scss',
-  schemas: [CUSTOM_ELEMENTS_SCHEMA]
+    selector: 'app-root',
+    imports: [IonRouterOutlet, UpdatesNotificationComponent],
+    templateUrl: './app.component.html',
+    styleUrl: './app.component.scss',
+    schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })
 export class AppComponent {
   title = 'StudyQuest';

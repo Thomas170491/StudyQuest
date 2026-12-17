@@ -13,7 +13,6 @@ import { CommonModule } from '@angular/common';
     `,
     styles: [``],
     encapsulation: ViewEncapsulation.None,
-    standalone: true,
     imports: [CommonModule]
 })
 export class UpdatesNotificationComponent {

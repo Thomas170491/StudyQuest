@@ -2,9 +2,10 @@ import { Component, OnInit } from '@angular/core';
 import { ExerciseService } from '../../../services/exercises/exercises.service';
 
 @Component({
-  selector: 'app-adddata',
-  templateUrl: './adddata.component.html',
-  styleUrls: ['./adddata.component.scss'],
+    selector: 'app-adddata',
+    templateUrl: './adddata.component.html',
+    styleUrls: ['./adddata.component.scss'],
+    standalone: false
 })
 export class AdddataComponent  implements OnInit {
 

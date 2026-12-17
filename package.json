@@ -10,18 +10,18 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/animations": "^18.2.0",
-    "@angular/cdk": "^18.2.2",
-    "@angular/common": "^18.2.0",
-    "@angular/compiler": "^18.2.0",
-    "@angular/core": "^18.2.0",
+    "@angular/animations": "^20.1.8",
+    "@angular/cdk": "^19.2.19",
+    "@angular/common": "^20.3.36",
+    "@angular/compiler": "^20.3.36",
+    "@angular/core": "^19.2.25",
     "@angular/fire": "^18.0.1",
-    "@angular/forms": "^18.2.0",
-    "@angular/material": "^18.2.2",
-    "@angular/platform-browser": "^18.2.0",
-    "@angular/platform-browser-dynamic": "^18.2.0",
-    "@angular/router": "^18.2.0",
-    "@angular/service-worker": "^18.2.2",
+    "@angular/forms": "^20.3.36",
+    "@angular/material": "^19.2.19",
+    "@angular/platform-browser": "^20.3.36",
+    "@angular/platform-browser-dynamic": "^20.0.7",
+    "@angular/router": "^20.3.36",
+    "@angular/service-worker": "^20.3.36",
     "@capacitor/angular": "^2.0.3",
     "@capacitor/camera": "^6.0.2",
     "@capacitor/core": "^6.1.2",
@@ -34,12 +34,12 @@
     "ngx-lottie": "^12.0.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
-    "zone.js": "~0.14.10"
+    "zone.js": "~0.15.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^18.2.0",
-    "@angular/cli": "^18.2.0",
-    "@angular/compiler-cli": "^18.2.0",
+    "@angular-devkit/build-angular": "^19.2.27",
+    "@angular/cli": "^19.2.27",
+    "@angular/compiler-cli": "^20.3.36",
     "@capacitor/cli": "6.1.2",
     "@ionic/angular-toolkit": "12.1.1",
     "@types/jasmine": "~5.1.0",
@@ -49,6 +49,6 @@
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
-    "typescript": "~5.5.2"
+    "typescript": "~5.9.3"
   }
 }

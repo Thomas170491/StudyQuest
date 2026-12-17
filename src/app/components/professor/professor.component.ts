@@ -20,12 +20,11 @@ const UIElements = [
 ]
   
 @Component({
-  selector: 'app-professor',
-  standalone: true,
-  imports: [...UIElements, NgIf],
-  templateUrl: './professor.component.html',
-  styleUrl: './professor.component.scss',
-  schemas: [CUSTOM_ELEMENTS_SCHEMA],
+    selector: 'app-professor',
+    imports: [...UIElements, NgIf],
+    templateUrl: './professor.component.html',
+    styleUrl: './professor.component.scss',
+    schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })
 export class ProfessorComponent implements OnInit {
 

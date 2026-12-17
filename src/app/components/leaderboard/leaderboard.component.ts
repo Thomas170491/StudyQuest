@@ -24,11 +24,10 @@ const UIElements = [
 
   ]
 @Component({
-  selector: 'app-leaderboard',
-  standalone: true,
-  imports: [AsyncPipe, NgFor, ...UIElements],
-  templateUrl: './leaderboard.component.html',
-  styleUrls: ['./leaderboard.component.scss']
+    selector: 'app-leaderboard',
+    imports: [AsyncPipe, NgFor, ...UIElements],
+    templateUrl: './leaderboard.component.html',
+    styleUrls: ['./leaderboard.component.scss']
 })
 export class LeaderboardComponent implements OnInit {
   leaderboard$!: Observable<LeaderboardEntry[]>;

@@ -30,11 +30,10 @@ const UIElements = [
 ]
 
 @Component({
-  selector: 'app-rewards',
-  standalone: true,
-  imports: [AsyncPipe, ...UIElements, NgFor, NgIf],
-  templateUrl: './rewards.component.html',
-  styleUrl: './rewards.component.scss'
+    selector: 'app-rewards',
+    imports: [AsyncPipe, ...UIElements, NgFor, NgIf],
+    templateUrl: './rewards.component.html',
+    styleUrl: './rewards.component.scss'
 })
 export class RewardsComponent implements OnInit {
 
