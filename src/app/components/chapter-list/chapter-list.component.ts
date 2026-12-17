@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Output } from '@angular/core';
 import { Chapter } from '../../interfaces';
-import { AsyncPipe, NgFor, NgIf } from '@angular/common';
+import { AsyncPipe } from '@angular/common';
 import { ChapterService } from '../../services/chapters/chapters.service';
 import { Observable } from 'rxjs';
 import { IonButton, IonCard, IonCardContent, IonCardHeader, IonCardTitle, IonContent, IonHeader, IonIcon, IonItem, IonLabel, IonList, IonListHeader, IonSpinner, IonTitle, IonToolbar } from '@ionic/angular/standalone';
@@ -29,7 +29,7 @@ const UIElements = [
 ]
 @Component({
     selector: 'app-chapter-list',
-    imports: [NgFor, NgIf, AsyncPipe, ...UIElements],
+    imports: [AsyncPipe, ...UIElements],
     templateUrl: './chapter-list.component.html',
     styleUrls: ['./chapter-list.component.scss',]
 })

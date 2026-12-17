@@ -2,7 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { RewardService } from '../../services/rewarrds/rewards.service';
 import { catchError, map, Observable, of, switchMap } from 'rxjs';
 import { Reward } from '../../interfaces';
-import { AsyncPipe, NgFor, NgIf } from '@angular/common';
+import { AsyncPipe } from '@angular/common';
 import { IonContent, IonGrid, IonHeader, IonRow, IonTitle,IonToolbar,IonCol, IonCardContent, IonCard, IonCardHeader, IonTab, IonCardTitle, IonList, IonItem, IonLabel } from '@ionic/angular/standalone';
 import { UserService } from '../../services/users/user-service.service';
 
@@ -31,7 +31,7 @@ const UIElements = [
 
 @Component({
     selector: 'app-rewards',
-    imports: [AsyncPipe, ...UIElements, NgFor, NgIf],
+    imports: [AsyncPipe, ...UIElements],
     templateUrl: './rewards.component.html',
     styleUrl: './rewards.component.scss'
 })

@@ -2,7 +2,7 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Observable } from 'rxjs';
 import {  Subject } from '../../interfaces';
 import { SubjectListService } from '../../services/subject-list/subject-list.service';
-import { AsyncPipe, JsonPipe, NgFor, NgIf } from '@angular/common';
+import { AsyncPipe, JsonPipe } from '@angular/common';
 import { ChapterListComponent } from '../chapter-list/chapter-list.component';;
 import { Router } from '@angular/router';
 import { FilterSubjectsByChapterPipe } from '../../pipes/FilterByChapter/filter-by-chapter-pipe.pipe';
@@ -25,7 +25,7 @@ const UIElements = [
 ]
 @Component({
     selector: 'app-subject-list',
-    imports: [NgIf, NgFor, AsyncPipe, JsonPipe, ChapterListComponent, FilterSubjectsByChapterPipe, ...UIElements],
+    imports: [AsyncPipe, JsonPipe, ChapterListComponent, FilterSubjectsByChapterPipe, ...UIElements],
     templateUrl: './subject-list.component.html',
     styleUrls: ['./subject-list.component.scss'] // Fixed typo from `styleUrl` to `styleUrls`
 })

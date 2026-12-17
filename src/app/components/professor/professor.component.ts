@@ -3,7 +3,7 @@ import { ProfService } from '../../services/prof/prof.service';
 import { IonAvatar, IonButton, IonCard, IonCardContent, IonCardHeader, IonCardSubtitle, IonCardTitle, IonFooter, IonIcon, IonItem, IonLabel, IonList, IonRadio, IonRadioGroup, IonSpinner } from '@ionic/angular/standalone';
 import '@lottiefiles/lottie-player';
 import { ExerciseService } from '../../services/exercises/exercises.service';
-import { NgIf } from '@angular/common';
+
 const UIElements = [
   IonCard,
   IonCardContent,
@@ -21,7 +21,7 @@ const UIElements = [
   
 @Component({
     selector: 'app-professor',
-    imports: [...UIElements, NgIf],
+    imports: [...UIElements],
     templateUrl: './professor.component.html',
     styleUrl: './professor.component.scss',
     schemas: [CUSTOM_ELEMENTS_SCHEMA]

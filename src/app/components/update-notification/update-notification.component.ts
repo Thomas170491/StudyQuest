@@ -9,8 +9,10 @@ import { CommonModule } from '@angular/common';
 @Component({
     selector: 'app-updates-notification',
     template: `
-        <div *ngIf="updateAvailable$ | async"> </div>
-    `,
+        @if (updateAvailable$ | async) {
+          <div> </div>
+        }
+        `,
     styles: [``],
     encapsulation: ViewEncapsulation.None,
     imports: [CommonModule]

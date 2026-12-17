@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { UserService } from '../../services/users/user-service.service';
 import { Observable } from 'rxjs';
 import { User } from '../../interfaces';
-import { AsyncPipe, NgIf } from '@angular/common';
+import { AsyncPipe } from '@angular/common';
 import { RewardsComponent } from '../rewards/rewards.component';
 import { Router, RouterModule } from '@angular/router';
 import {  IonContent, IonHeader, IonList, IonToolbar,IonMenu, IonTitle, IonItem, IonCard, IonCardContent, IonCardHeader, IonCardTitle, IonSpinner, IonAvatar, IonButton, IonMenuButton, IonButtons } from '@ionic/angular/standalone';
@@ -30,7 +30,7 @@ const UIElements = [
 ]
 @Component({
     selector: 'app-profile',
-    imports: [AsyncPipe, RewardsComponent, RouterModule, NgIf, ...UIElements],
+    imports: [AsyncPipe, RewardsComponent, RouterModule, ...UIElements],
     templateUrl: './profile.component.html',
     styleUrl: './profile.component.scss'
 })
