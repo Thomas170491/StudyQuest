@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { AsyncPipe } from '@angular/common';
 import { LeaderboardService } from '../../services/leaderboard/leaderboard.service';
 import { Observable } from 'rxjs';
@@ -27,6 +27,7 @@ const UIElements = [
     selector: 'app-leaderboard',
     imports: [AsyncPipe, ...UIElements],
     templateUrl: './leaderboard.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./leaderboard.component.scss']
 })
 export class LeaderboardComponent implements OnInit {

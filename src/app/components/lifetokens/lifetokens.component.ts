@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { LifetokenserviceService } from '../../services/lifetokenservice/lifetokenservice.service';
 import { Observable } from 'rxjs';
 import { IonContent, IonHeader, IonIcon, IonTitle, IonToolbar } from '@ionic/angular/standalone';
@@ -19,6 +19,7 @@ const UIElements = [
     selector: 'app-lifetokens',
     imports: [AsyncPipe, ...UIElements],
     templateUrl: './lifetokens.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './lifetokens.component.scss'
 })
 export class LifetokensComponent {

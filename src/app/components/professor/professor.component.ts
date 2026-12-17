@@ -1,4 +1,4 @@
-import { Component, CUSTOM_ELEMENTS_SCHEMA,  EventEmitter,  Input,  OnInit, Output } from '@angular/core';
+import { Component, CUSTOM_ELEMENTS_SCHEMA, EventEmitter, Input, OnInit, Output, ChangeDetectionStrategy } from '@angular/core';
 import { ProfService } from '../../services/prof/prof.service';
 import { IonAvatar, IonButton, IonCard, IonCardContent, IonCardHeader, IonCardSubtitle, IonCardTitle, IonFooter, IonIcon, IonItem, IonLabel, IonList, IonRadio, IonRadioGroup, IonSpinner } from '@ionic/angular/standalone';
 import '@lottiefiles/lottie-player';
@@ -24,6 +24,7 @@ const UIElements = [
     imports: [...UIElements],
     templateUrl: './professor.component.html',
     styleUrl: './professor.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })
 export class ProfessorComponent implements OnInit {

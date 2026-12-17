@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
  import { Router } from '@angular/router';
 import { IonButton, IonContent } from '@ionic/angular/standalone';
 
@@ -11,6 +11,7 @@ const UIElements = [
     selector: 'app-home',
     imports: [...UIElements],
     templateUrl: './home.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './home.component.scss'
 })
 export class HomePageComponent {

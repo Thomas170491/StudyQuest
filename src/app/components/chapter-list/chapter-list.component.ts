@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Output } from '@angular/core';
+import { Component, EventEmitter, Output, ChangeDetectionStrategy } from '@angular/core';
 import { Chapter } from '../../interfaces';
 import { AsyncPipe } from '@angular/common';
 import { ChapterService } from '../../services/chapters/chapters.service';
@@ -31,6 +31,7 @@ const UIElements = [
     selector: 'app-chapter-list',
     imports: [AsyncPipe, ...UIElements],
     templateUrl: './chapter-list.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./chapter-list.component.scss',]
 })
 export class ChapterListComponent {

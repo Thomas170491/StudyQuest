@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation } from '@angular/core';
+import { Component, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/core';
 import { SwUpdate } from '@angular/service-worker';
 import { merge, Observable, of, Subject } from 'rxjs';
 import { map, filter } from 'rxjs/operators';
@@ -15,6 +15,7 @@ import { CommonModule } from '@angular/common';
         `,
     styles: [``],
     encapsulation: ViewEncapsulation.None,
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [CommonModule]
 })
 export class UpdatesNotificationComponent {

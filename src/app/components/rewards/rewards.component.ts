@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { RewardService } from '../../services/rewarrds/rewards.service';
 import { catchError, map, Observable, of, switchMap } from 'rxjs';
 import { Reward } from '../../interfaces';
@@ -33,6 +33,7 @@ const UIElements = [
     selector: 'app-rewards',
     imports: [AsyncPipe, ...UIElements],
     templateUrl: './rewards.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './rewards.component.scss'
 })
 export class RewardsComponent implements OnInit {

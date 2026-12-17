@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { UserService } from '../../services/users/user-service.service';
 import { Observable } from 'rxjs';
 import { User } from '../../interfaces';
@@ -32,6 +32,7 @@ const UIElements = [
     selector: 'app-profile',
     imports: [AsyncPipe, RewardsComponent, RouterModule, ...UIElements],
     templateUrl: './profile.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './profile.component.scss'
 })
 export class ProfileComponent {

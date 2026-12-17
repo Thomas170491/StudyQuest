@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { Observable } from 'rxjs';
 import {  Subject } from '../../interfaces';
 import { SubjectListService } from '../../services/subject-list/subject-list.service';
@@ -27,6 +27,7 @@ const UIElements = [
     selector: 'app-subject-list',
     imports: [AsyncPipe, JsonPipe, ChapterListComponent, FilterSubjectsByChapterPipe, ...UIElements],
     templateUrl: './subject-list.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./subject-list.component.scss'] // Fixed typo from `styleUrl` to `styleUrls`
 })
 export class SubjectListComponent {

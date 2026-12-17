@@ -1,4 +1,4 @@
-import { Component, ViewChild } from '@angular/core';
+import { Component, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { ChapterListComponent } from '../chapter-list/chapter-list.component';
 import { SubjectListComponent } from '../subject-list/subject-list.component';
 import { ExerciseComponent } from '../exercise/exercise.component';
@@ -23,6 +23,7 @@ const UIElements = [
     selector: 'app-select',
     imports: [ChapterListComponent, SubjectListComponent, ExerciseComponent, LifetokensComponent, AsyncPipe, NgTemplateOutlet, ...UIElements],
     templateUrl: './select.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './select.component.scss'
 })
 
